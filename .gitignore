@@ -1,0 +1,20 @@
+# Node.js dependencies
+node_modules/
+
+# Nodemon configuration
+nodemon.json
+
+# Logs
+*.log
+logs/
+
+# Build output
+dist/
+build/
+
+# Dependency directories (optional, if you don’t want to track them)
+node_modules/
+
+# Optional: environment files (uncomment if you use them and want to ignore)
+# .env
+# .env.local
